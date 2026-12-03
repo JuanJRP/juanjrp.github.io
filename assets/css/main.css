@@ -28,8 +28,8 @@
   --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
   --radius: 12px;
-  --gutter: 16px;
-  --max: 1200px;
+  --gutter: clamp(16px, 5vw, 96px);
+  --max: none;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 
   color-scheme: light;
@@ -375,7 +375,7 @@ ul, ol { margin: 0; padding: 0; }
   font-family: var(--font-mono); font-size: 11px; color: var(--accent); background: var(--accent-soft);
   vertical-align: 2px;
 }
-.job ul { margin-top: 10px; padding-left: 18px; color: var(--muted); }
+.job ul { margin-top: 10px; padding-left: 18px; color: var(--muted); max-width: 90ch; }
 .job li + li { margin-top: 4px; }
 .job li::marker { color: var(--accent); }
 
@@ -392,6 +392,7 @@ ul, ol { margin: 0; padding: 0; }
 
 .projects { display: grid; gap: 16px; }
 @media (min-width: 680px) { .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1700px) { .projects { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 .project {
   --mx: 50%; --my: 50%;
