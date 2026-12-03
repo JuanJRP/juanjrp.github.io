@@ -264,14 +264,14 @@ def page(case: dict, lang: str) -> str:
   <meta property="og:url" content="{url}">
   <meta property="og:title" content="{c['title']} · {u['case']}">
   <meta property="og:description" content="{html.escape(lead_plain)}">
-  <meta property="og:image" content="{BASE}/assets/images/og.png?v=20261202">
+  <meta property="og:image" content="{BASE}/assets/images/og.png?v=20261203">
   <meta property="og:locale" content="{u['locale']}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/main.css?v=20261202">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261203">
   <script>document.documentElement.classList.add("js");try{{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 </head>
 <body>
@@ -309,7 +309,7 @@ def page(case: dict, lang: str) -> str:
       <a href="https://github.com/JuanJRP/juanjrp.github.io">{u['site']}</a>
     </div>
   </footer>
-  <script src="/assets/js/main.js?v=20261202" defer></script>
+  <script src="/assets/js/main.js?v=20261203" defer></script>
 </body>
 </html>
 """

@@ -117,7 +117,7 @@
   const text = (sel) => document.querySelector(sel)?.textContent.trim().replace(/\s+/g, " ") ?? "";
   const linkTo = (href, label) => { const a = document.createElement("a"); a.href = href; a.textContent = label; return a; };
   const contactId = es ? "#contacto" : "#contact";
-  const cvLink = document.querySelector('a[href$=".pdf"]');
+  const cvLink = document.querySelector('a[href*=".pdf"]');
 
   const COMMANDS = {
     help: () => [T.help, ...Object.keys(COMMANDS).filter((k) => !ALIASES[k]).map((k) => `  ${k}`)],
